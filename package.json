@@ -1,0 +1,25 @@
+{
+  "name": "krishi-intelli-ai",
+  "version": "1.0.0",
+  "description": "Krishi Intell AI - An Intelligent Farmer Selling, Negotiation & Transport Platform",
+  "scripts": {
+    "install:backend": "npm --prefix backend install",
+    "install:frontend": "npm --prefix frontend install",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "start:backend": "npm --prefix backend start",
+    "dev:backend": "npm --prefix backend run dev",
+    "start:frontend": "npm --prefix frontend run dev",
+    "seed": "npm --prefix backend run seed",
+    "test": "npm --prefix backend run test:api",
+    "build": "npm --prefix frontend run build"
+  },
+  "keywords": [
+    "agritech",
+    "farmer-marketplace",
+    "negotiation",
+    "shared-transport",
+    "ai"
+  ],
+  "author": "MCA Project Team",
+  "license": "MIT"
+}
